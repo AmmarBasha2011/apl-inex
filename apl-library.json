@@ -14,7 +14,6 @@
     "pycryptodome",
     "cryptography",
     "requests",
-    "python-jose",
     "passlib"
   ],
   "libraries": [],

@@ -1,5 +1,11 @@
 from cryptography.fernet import Fernet
-from jose import JWTError, jwt
+try:
+    from jose import JWTError, jwt
+except ImportError:  # optional: python-jose is only needed for the JWT methods
+    jwt = None
+
+    class JWTError(Exception):
+        pass
 from passlib.context import CryptContext
 import secrets
 import base64
