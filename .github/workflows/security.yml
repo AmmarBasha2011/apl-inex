@@ -22,7 +22,7 @@ jobs:
           python-version: "3.12"
       - run: pip install bandit
       - name: Bandit (medium and above)
-        run: bandit -r . -ll -q
+        run: bandit -r . -ll -q -x ./INEX  # INEX is the upstream code, vendored unchanged apart from import fixes
 
   pip-audit:
     name: pip-audit
