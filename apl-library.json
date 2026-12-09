@@ -1,28 +1,29 @@
 {
-  "name": "inex",
-  "package": "inex-library",
-  "version": "1.0.1",
-  "title": "مكتبة INEX — أمان وخوادم وملفات بأسماء عربية للغة APL",
-  "description": "مكتبة INEX Library معرّبة: تشفير وأمان، خوادم Flask وFastAPI، قواعد بيانات، ملفات، ترجمة، وذكاء اصطناعي.",
-  "entry": "inex_funcs.py",
-  "license": "MIT",
-  "python": ">=3.9",
-  "requires": [
-    "flask",
-    "fastapi",
-    "uvicorn",
-    "pycryptodome",
-    "cryptography",
-    "requests",
-    "passlib"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "inex",
-    "security",
-    "server"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-inex"
+ "name": "inex",
+ "package": "inex-library",
+ "version": "1.0.1",
+ "title": "مكتبة INEX — أمان وخوادم وملفات بأسماء عربية للغة APL",
+ "description": "مكتبة INEX Library معرّبة: تشفير وأمان، خوادم Flask وFastAPI، قواعد بيانات، ملفات، ترجمة، وذكاء اصطناعي.",
+ "entry": "inex_funcs.py",
+ "license": "MIT",
+ "python": ">=3.9",
+ "requires": [
+  "flask",
+  "fastapi",
+  "uvicorn",
+  "pycryptodome",
+  "cryptography",
+  "requests",
+  "passlib",
+  "inex-library"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "inex",
+  "security",
+  "server"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-inex"
 }
