@@ -15,7 +15,9 @@
   "cryptography",
   "requests",
   "passlib",
-  "inex-library"
+  "inex-library",
+  "pillow>=13.0.0",
+  "soupsieve>=4.0.0"
  ],
  "libraries": [],
  "keywords": [

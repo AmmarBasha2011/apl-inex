@@ -41,7 +41,10 @@ jobs:
           open("audit-requirements.txt", "w").write("\n".join(reqs) + "\n")
           PY
           if [ -s audit-requirements.txt ] && [ "$(tr -d '[:space:]' < audit-requirements.txt)" != "" ]; then
-            pip-audit -r audit-requirements.txt
+            # الثغرات المقبولة في audit-ignored.txt (سبب وتاريخ لكل واحدة).
+            ignores=$(awk -F'\t' '!/^#/ && NF {printf "--ignore-vuln %s ", $1}' audit-ignored.txt)
+            echo "accepted vulnerabilities: $(awk -F'\t' '!/^#/ && NF' audit-ignored.txt | wc -l)"
+            pip-audit -r audit-requirements.txt $ignores
           else
             echo "No pip requirements to audit"
           fi
