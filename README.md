@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة INEX للغة APL
 
 نسخة معرّبة من [INEX Library](https://github.com/AmmarBasha2011/inex_library) (الإصدار 1.0.1، رخصة MIT، INEX Team). كل الأسماء الإنجليزية الأصلية شغالة زي ما هي، وأضفنا أسماء عربية جنبها.
